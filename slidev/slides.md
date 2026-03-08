@@ -276,6 +276,6 @@ class: text-center
 
 <div class="mt-10 text-base opacity-50">
 
-Cursor Meetup Fukuoka #2
+Mosshi Meetup　Tokyo #00
 
 </div>
