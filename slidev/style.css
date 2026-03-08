@@ -1,0 +1,17 @@
+.slidev-layout {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 182, 193, 0.5) 0%,
+    rgba(255, 218, 185, 0.45) 18%,
+    rgba(255, 255, 200, 0.4) 34%,
+    rgba(200, 240, 210, 0.4) 50%,
+    rgba(200, 220, 255, 0.4) 68%,
+    rgba(220, 190, 255, 0.45) 84%,
+    rgba(255, 182, 220, 0.5) 100%
+  ) !important;
+}
+
+h1, h2, h3 {
+  color: #c0306a !important;
+  -webkit-text-fill-color: #c0306a !important;
+}
